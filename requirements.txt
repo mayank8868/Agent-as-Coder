@@ -1,0 +1,12 @@
+# Core data & PDF
+pandas>=2.2.2
+python-dateutil>=2.9.0
+pdfplumber>=0.11.4
+
+# LLM + Orchestration
+google-generativeai>=0.7.2
+langgraph>=0.2.25
+langchain-core>=0.2.36
+
+# Testing
+pytest>=8.2.0
